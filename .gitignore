@@ -1,0 +1,10 @@
+# Plaud daily digest output - personal transcripts & action items, never commit
+plaud/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
